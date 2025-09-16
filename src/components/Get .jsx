@@ -46,7 +46,7 @@ const Get = () => {
                     </div>
 
                     <div className="w-full max-w-xl">
-                        <h2 className='w-full py-2 px-3 border-2 border-secondary rounded-md text-center font-NT text-primary hover:text-white hover:bg-primary duration-100 ease-in-out'>
+                        <h2 className='w-full py-2 px-3 border-2 border-secondary rounded-md text-center font-NT text-primary hover:text-white hover:bg-primary duration-100 ease-in-out cursor-pointer'>
                             Send message
                         </h2>
                     </div>
